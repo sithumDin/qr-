@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff; --fg: #0f172a; --muted: #475569; --card: #f8fafc; --border: #e2e8f0;
+  --brand: #4f46e5; --brand-fg: #ffffff; --danger: #b91c1c;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0b1020; --fg: #e5e7eb; --muted: #a3aec2; --card: #121933; --border: #25305a; --brand: #818cf8; --brand-fg: #0b1020; --danger: #f87171; }
+}
+@theme inline {
+  --color-bg: var(--bg); --color-fg: var(--fg); --color-muted: var(--muted); --color-card: var(--card);
+  --color-border: var(--border); --color-brand: var(--brand); --color-brand-fg: var(--brand-fg); --color-danger: var(--danger);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--font-sans); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border-radius: .6rem; padding: .6rem 1rem; font-weight: 600; font-size: .95rem; border: 1px solid var(--border); background: var(--card); color: var(--fg); cursor: pointer; text-decoration: none; }
+.btn:hover { border-color: var(--brand); }
+.btn-primary { background: var(--brand); color: var(--brand-fg); border-color: var(--brand); }
+.btn-danger { color: var(--danger); }
+.input { width: 100%; border-radius: .6rem; border: 1px solid var(--border); background: var(--bg); color: var(--fg); padding: .6rem .75rem; font-size: 1rem; }
+.input:focus-visible, .btn:focus-visible, a:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.card { border: 1px solid var(--border); background: var(--card); border-radius: 1rem; padding: 1.25rem; }
+.prose-qr h2 { font-size: 1.5rem; font-weight: 700; margin: 2rem 0 .75rem; line-height: 1.25; }
+.prose-qr p { margin: .75rem 0; line-height: 1.75; color: var(--muted); }
+.prose-qr ul, .prose-qr ol { margin: .75rem 0 .75rem 1.25rem; color: var(--muted); line-height: 1.75; }
+.prose-qr ul { list-style: disc; } .prose-qr ol { list-style: decimal; }
+.prose-qr a { color: var(--brand); text-decoration: underline; }
