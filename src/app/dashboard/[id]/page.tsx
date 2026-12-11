@@ -52,7 +52,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
   const qrUrl = `${SITE_URL}/r/${qr.slug}`;
   return (
     <main className="mx-auto max-w-5xl px-4 py-10">
-      <p className="mb-2 text-sm"><Link href="/dashboard" className="text-brand underline">← Dashboard</Link></p>
+      <p className="mb-2 text-sm"><Link href="/dashboard" className="text-fg underline underline-offset-4">← Dashboard</Link></p>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-2xl font-extrabold">{qr.title}</h1>
         <div className="flex gap-2">

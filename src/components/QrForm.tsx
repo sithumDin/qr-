@@ -26,18 +26,19 @@ function F({ id, label, value, onChange, ...p }: { id: string; label: string; va
   );
 }
 
-export function QrForm({ action, initial, qrUrl, submitLabel }: {
+export function QrForm({ action, initial, qrUrl, submitLabel, defaultType }: {
+  defaultType?: Type;
   action: (s: QrState, fd: FormData) => Promise<QrState>;
   initial?: { type: Type; title: string; fgColor: string; bgColor: string; data: AnyData };
   qrUrl: string;
   submitLabel: string;
 }) {
   const [state, formAction, pending] = useActionState(action, undefined);
-  const [type, setType] = useState<Type>(initial?.type ?? "url");
+  const [type, setType] = useState<Type>(initial?.type ?? defaultType ?? "url");
   const [title, setTitle] = useState(initial?.title ?? "");
-  const [fg, setFg] = useState(initial?.fgColor ?? "#111827");
+  const [fg, setFg] = useState(initial?.fgColor ?? "#000000");
   const [bg, setBg] = useState(initial?.bgColor ?? "#ffffff");
-  const [data, setData] = useState<AnyData>(initial?.data ?? blank.url);
+  const [data, setData] = useState<AnyData>(initial?.data ?? blank[defaultType ?? "url"]);
   const d = (k: string) => (v: string) => setData((s) => ({ ...s, [k]: v }));
   const s = (k: string): string => data[k] ?? "";
 

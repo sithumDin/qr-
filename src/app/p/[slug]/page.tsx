@@ -95,7 +95,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       {qr.type === "vcard" && <Vcard d={qr.data as VcardData} slug={slug} />}
       {qr.type === "links" && <Links d={qr.data as LinksData} />}
       {qr.type === "url" && (
-        <p>Redirecting… <a className="text-brand underline" href={(qr.data as { url: string }).url}>Continue</a></p>
+        <p>Redirecting… <a className="text-fg underline underline-offset-4" href={(qr.data as { url: string }).url}>Continue</a></p>
       )}
     </main>
   );

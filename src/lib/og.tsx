@@ -12,7 +12,7 @@ export function ogImage(title: string, subtitle: string) {
           <div style={{ fontSize: 68, fontWeight: 800, lineHeight: 1.1, display: "flex" }}>{title}</div>
           <div style={{ fontSize: 32, marginTop: 24, opacity: 0.85, display: "flex" }}>{subtitle}</div>
         </div>
-        <div style={{ fontSize: 28, display: "flex" }}>100% free · Dynamic QR codes · Scan analytics</div>
+        <div style={{ fontSize: 28, display: "flex" }}>100% free · No expiry · No subscription</div>
       </div>
     ),
     ogSize,

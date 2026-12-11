@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { JsonLd } from "./JsonLd";
-import { StaticGenerator } from "./StaticGenerator";
+import { QrStudio } from "./QrStudio";
+import { IndustryHero } from "./UseCaseArt";
+import { AnalyticsPreview, PrintTips, StaticVsDynamic } from "./Visuals";
+import { HowItWorks } from "./Manual";
 import { breadcrumbLd, faqLd, softwareLd } from "@/lib/seo";
 import type { Landing } from "@/content/types";
 
@@ -12,13 +15,15 @@ export function LandingPage({ page, path, parent }: { page: Landing; path: strin
     { q: "Do I need to sign up to use the generator?", a: "No. The generator on this page works instantly in your browser with no signup. Sign up only if you want editable, trackable dynamic QR codes." },
   ];
   return (
-    <main className="mx-auto max-w-4xl px-4 py-8">
+    <main className="mx-auto max-w-4xl px-4 py-10">
       <JsonLd data={[breadcrumbLd(crumbs), faqLd(faqs), softwareLd()]} />
       <Breadcrumbs items={crumbs} />
-      <h1 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">{page.h1}</h1>
+      <h1 className="mt-6 text-4xl font-extrabold tracking-tight sm:text-5xl">{page.h1}</h1>
       <p className="mt-3 text-lg text-muted">{page.intro}</p>
-      <div className="my-6"><StaticGenerator mode={page.mode} placeholder={page.placeholder} /></div>
-      <article className="prose-qr">
+      {parent?.path === "/use-cases" && <IndustryHero slug={page.slug} />}
+      <div className="my-6"><QrStudio mode={page.mode} placeholder={page.placeholder} showTabs={false} /></div>
+      <div className="-mx-4"><HowItWorks /><StaticVsDynamic /></div>
+      <article className="prose-qr mt-12">
         {page.sections.map((s) => (
           <section key={s.h}>
             <h2>{s.h}</h2>
@@ -28,13 +33,14 @@ export function LandingPage({ page, path, parent }: { page: Landing; path: strin
         ))}
         <section>
           <h2>How our free QR code generator works</h2>
-          <p>Everything on this page runs in your browser: type your content, choose colours, and download a crisp PNG or scalable SVG. We never charge, never add a watermark and never put a time limit on static codes. When you need a code you can change after printing, create a free account and make a dynamic QR code that redirects through a short link, with scan analytics showing totals, the last 30 days, countries, devices and operating systems.</p>
+          <p>Everything on this page runs in your browser: type your content, choose colours, and download a crisp PNG or scalable SVG. Static codes are free forever, with no watermark and no time limit. When you need a code you can change after printing, create a free account and make a dynamic QR code that redirects through a short link, with scan analytics showing totals, the last 30 days, countries, devices and operating systems.</p>
         </section>
       </article>
-      <section className="card mt-8 text-center">
-        <h2 className="text-xl font-bold">Want to edit it later and track scans?</h2>
-        <p className="mt-1 text-muted">Dynamic QR codes are 100% free: change the destination any time, pause or resume, and see who scans.</p>
-        <Link href="/signup" className="btn btn-primary mt-4">Create a free dynamic QR</Link>
+      <div className="-mx-4"><PrintTips /><AnalyticsPreview /></div>
+      <section className="card mt-16 text-center">
+        <h2 className="text-xl font-bold">Edit it later. Track every scan. Still free.</h2>
+        <p className="mt-1 text-muted">Dynamic QR codes are free: change the destination any time, pause or resume, and see who scans. No subscription.</p>
+        <div className="mt-4 flex flex-wrap justify-center gap-3"><Link href="/signup" className="btn btn-primary">Create a free dynamic QR</Link></div>
       </section>
       <section className="mt-10">
         <h2 className="text-2xl font-bold">Frequently asked questions</h2>
