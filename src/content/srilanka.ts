@@ -17,7 +17,7 @@ export const sriLanka: Landing = {
     { h: "Getting started", p: ["Use the free generator on this page for an instant static code. If you want to edit the destination later and see how many people scanned, create a free account and make a dynamic QR. It takes about two minutes, and works with Dialog, Mobitel, Hutch and Airtel networks because scanning only needs a normal mobile connection."] },
   ],
   faqs: [
-    { q: "Is the QR code generator free for Sri Lankan users?", a: "Yes, completely free with no plans, trials or scan limits." },
+    { q: "Is the QR code generator free for Sri Lankan users?", a: "Yes, completely free. No plans, trials, subscriptions or scan limits, and static codes need no signup." },
     { q: "Can I show prices in rupees?", a: "Yes, the menu type uses LKR by default." },
     { q: "Does this create LankaQR payment codes?", a: "No. LankaQR codes are issued by your bank or provider. Use them alongside your dynamic QR." },
     { q: "How do I write my WhatsApp number?", a: "Use 94 followed by the number without the leading zero, for example 94771234567." },

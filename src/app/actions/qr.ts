@@ -5,15 +5,13 @@ import { and, eq } from "drizzle-orm";
 import { nanoid } from "nanoid";
 import { db } from "@/db";
 import { qrCodes } from "@/db/schema";
-import { getSession } from "@/lib/session";
+import { requireUser } from "@/lib/auth";
 import { dataSchemas, qrInput } from "@/lib/validation";
 
 export type QrState = { error?: string } | undefined;
 
 async function uid() {
-  const s = await getSession();
-  if (!s) redirect("/login");
-  return s.userId;
+  return (await requireUser()).id;
 }
 
 function parse(fd: FormData) {

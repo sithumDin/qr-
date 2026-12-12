@@ -35,7 +35,7 @@ export function QrPreview({ value, fg, bg, filename = "qr-code", disabled = fals
 
   return (
     <div className="flex flex-col items-center gap-3">
-      <div className="aspect-square w-64 overflow-hidden rounded-xl border border-border" style={{ background: bg }}>
+      <div className="aspect-square w-64 overflow-hidden rounded-2xl border border-border shadow-sm" style={{ background: bg }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         {src && <img src={src} width={256} height={256} alt={`QR code encoding ${text.slice(0, 60)}`} className={`h-full w-full ${disabled ? "opacity-30" : ""}`} />}
       </div>

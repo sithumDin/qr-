@@ -156,3 +156,24 @@ export const guides: Guide[] = [
   },
 ];
 export const guideBySlug = (s: string) => guides.find((g) => g.slug === s);
+
+guides.push({
+  slug: "qr-codes-that-never-expire",
+  title: "QR Codes That Never Expire: Free Permanent QR Codes",
+  h1: "How to Make a Free QR Code That Never Expires",
+  description: "Why some QR codes stop working, which ones are permanent, and how to create a free QR code with no expiration date, no subscription and no trial.",
+  date: "2026-12-12",
+  intro: "Nothing is more frustrating than a printed QR code that suddenly stops working. A QR code never expires by itself. What expires is the paid trial or subscription behind it. Here is how to make sure yours lasts, for free.",
+  sections: [
+    { h: "Why QR codes stop working", p: ["A static QR code stores your content directly inside the pattern, so it works forever, with nothing to switch off. A dynamic QR code stores a short link on a provider's server. If a free trial ends, a subscription lapses or the provider shuts down, that link stops redirecting and every printed code goes dead."] },
+    { h: "Option 1: a free static QR code", p: ["If the destination will never change, a static QR code is the simplest permanent option. It is free, needs no account, and cannot be disabled by anyone. Use our free generator and download an SVG for print."] },
+    { h: "Option 2: a free dynamic QR code", p: ["If you need to edit the destination, track scans or update a menu after printing, you need a dynamic code. Ours are free, with no trial period, no scan limit and no subscription, so there is no payment that can lapse."] },
+    { h: "Checklist before you print", list: ["Is the code static, or does the dynamic service have no trial or paid plan that can end?", "Does the provider list scan limits or dynamic code caps?", "Do you keep a record of the destination in case you ever need to migrate?", "Have you tested the printed code on iPhone and Android?"] },
+  ],
+  faqs: [
+    { q: "Do QR codes expire?", a: "The pattern itself never expires. Only dynamic QR codes from paid or trial services can stop working, if the plan ends." },
+    { q: "Are static QR codes permanent?", a: "Yes. A static QR code contains the data itself, so it works forever without any server." },
+    { q: "Are your dynamic QR codes free?", a: "Yes. There is no subscription, trial or scan limit." },
+  ],
+  related: [R("/qr-code-generator/url", "URL QR code generator"), R("/guides/static-vs-dynamic-qr-codes", "Static vs dynamic")],
+});

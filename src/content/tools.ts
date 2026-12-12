@@ -117,7 +117,7 @@ export const tools: Landing[] = [
       { q: "Does the code work with WhatsApp Business?", a: "Yes. The wa.me link opens whichever WhatsApp app is installed and registered with that number." },
       { q: "Why does my code say the number is invalid?", a: "Usually the number includes a leading zero or plus sign. Use the format 94771234567 for Sri Lanka." },
       { q: "Can I pre-fill a message?", a: "Yes, add it in the message field and it appears in the chat box ready to send." },
-      { q: "Is it free?", a: "Yes, completely free, with no signup for static codes." },
+      { q: "Is it free?", a: "Yes, completely free with no subscription. Static codes need no signup, and dynamic codes are free with a free account." },
     ],
     related: [R("/sri-lanka", "QR codes in Sri Lanka"), R("/use-cases/real-estate", "Real estate QR codes"), R("/qr-code-generator/vcard", "vCard QR code")],
   },

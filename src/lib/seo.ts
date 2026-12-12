@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import { SITE_NAME, SITE_URL } from "./env";
 
-export function pageMetadata(o: { title: string; description: string; path: string }): Metadata {
+export function pageMetadata(o: { title: string; description: string; path: string; image?: string }): Metadata {
   const url = `${SITE_URL}${o.path}`;
+  const images = o.image ? [{ url: `${SITE_URL}${o.image}`, width: 1080, height: 1350 }] : undefined;
   return {
     title: o.title,
     description: o.description,
     alternates: { canonical: url },
-    openGraph: { title: o.title, description: o.description, url, siteName: SITE_NAME, type: "website", locale: "en_LK" },
-    twitter: { card: "summary_large_image", title: o.title, description: o.description },
+    openGraph: { title: o.title, description: o.description, url, siteName: SITE_NAME, type: "website", locale: "en_LK", images },
+    twitter: { card: "summary_large_image", title: o.title, description: o.description, images: images?.map((i) => i.url) },
   };
 }
 
