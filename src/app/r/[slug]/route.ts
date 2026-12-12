@@ -4,7 +4,7 @@ import { db } from "@/db";
 import { qrCodes } from "@/db/schema";
 import { isBot, logScan } from "@/lib/scan";
 import { rateLimit } from "@/lib/rate-limit";
-import { SITE_NAME } from "@/lib/env";
+import { SITE_NAME, SITE_URL } from "@/lib/env";
 
 function page(title: string, msg: string, status: number) {
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${title}</title><style>body{font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#f8fafc;color:#0f172a;text-align:center;padding:1rem}main{max-width:26rem}h1{font-size:1.5rem}p{color:#475569}a{color:#4f46e5}</style></head><body><main><h1>${title}</h1><p>${msg}</p><p><a href="/">Visit ${SITE_NAME}</a></p></main></body></html>`;
@@ -33,5 +33,5 @@ export async function GET(req: Request, ctx: { params: Promise<{ slug: string }>
     const url = (qr.data as { url?: string }).url;
     if (url && /^https?:\/\//i.test(url)) return NextResponse.redirect(url, 302);
   }
-  return NextResponse.redirect(new URL(`/p/${slug}`, req.url), 302);
+  return NextResponse.redirect(new URL(`/p/${slug}`, SITE_URL), 302);
 }
