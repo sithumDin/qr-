@@ -11,7 +11,7 @@ npm run build
 mkdir -p ~/.config/systemd/user
 cat > ~/.config/systemd/user/qrlanka.service <<UNIT
 [Unit]
-Description=QRLanka
+Description=ThingsString QR
 
 [Service]
 WorkingDirectory=$PWD

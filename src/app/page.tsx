@@ -11,7 +11,8 @@ import { tools } from "@/content/tools";
 import { useCases } from "@/content/usecases";
 
 export const metadata = pageMetadata({
-  title: `Free QR Code Generator – No Expiry, No Signup, No Subscription | ${SITE_NAME}`,
+  title: `${SITE_NAME}: Free QR Code Generator – No Expiry, No Subscription`,
+  absoluteTitle: true,
   description: "100% free QR code generator: static and dynamic QR codes that never expire. No subscription, no watermark, no scan limits. QR menus, vCard, WhatsApp, WiFi.",
   path: "/",
 });
@@ -21,7 +22,7 @@ const faqs = [
   { q: "Do the QR codes expire?", a: "No. Static QR codes store the content in the image so they work forever, and our dynamic QR codes have no trial or paid plan that can run out." },
   { q: "What is a dynamic QR code?", a: "A dynamic QR code points to a short link you control. Change the destination or content later without reprinting, and see scan statistics." },
   { q: "Do I need an account?", a: "Not for static codes. Create a free account, verified by email or Google, to make editable dynamic codes with scan analytics." },
-  { q: "Can I make a QR menu for my restaurant?", a: "Yes. Build a digital menu with sections, items and LKR prices, and update it any time while the printed QR code stays the same." },
+  { q: "Can I make a QR menu for my restaurant?", a: "Yes. Build a digital menu with sections, items and prices in any currency, and update it any time while the printed QR code stays the same." },
   { q: "Which file formats can I download?", a: "PNG for screens and SVG for print, with your chosen colours." },
 ];
 
@@ -78,7 +79,6 @@ export default function Home() {
         <h2 className="text-2xl font-bold sm:text-3xl">QR codes for your industry</h2>
         <ul className="mt-5 flex flex-wrap gap-2">
           {useCases.map((t) => <li key={t.slug}><Link href={`/use-cases/${t.slug}`} className="btn">{t.name}</Link></li>)}
-          <li><Link href="/sri-lanka" className="btn">QR code generator Sri Lanka</Link></li>
         </ul>
       </section>
 

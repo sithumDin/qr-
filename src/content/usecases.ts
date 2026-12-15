@@ -3,13 +3,13 @@ const R = (href: string, label: string) => ({ href, label });
 
 export const useCases: Landing[] = [
   {
-    slug: "restaurants", name: "Restaurants", mode: "url", placeholder: "https://your-restaurant.lk/menu",
-    title: "QR Codes for Restaurants – Free QR Menu, Reviews & Orders",
+    slug: "restaurants", name: "Restaurants", mode: "url", placeholder: "https://your-restaurant.com/menu",
+    title: "Free QR Codes for Restaurants – Free QR Menu, Reviews & Orders",
     h1: "QR Codes for Restaurants and Cafes",
     description: "Free QR codes for restaurants: digital menu, Google reviews, WhatsApp orders, WiFi and loyalty. Edit anytime and track scans.",
-    intro: "Restaurants were among the first businesses to adopt QR codes, and the reason is practical: a single printed square can replace menus, review cards, WiFi slips and delivery order forms. Here is how restaurants and cafes in Sri Lanka and beyond use them, and how to start for free.",
+    intro: "Restaurants were among the first businesses to adopt QR codes, and the reason is practical: a single printed square can replace menus, review cards, WiFi slips and delivery order forms. Here is how restaurants and cafes around the world use them, and how to start for free.",
     sections: [
-      { h: "A digital menu that you can edit in seconds", p: ["Prices of rice, chicken and seafood move often, and reprinting laminated menus is slow and costly. A dynamic QR menu keeps one printed code on every table while you edit dishes, mark items sold out and add specials from your phone. Guests always see today's menu.", "Build the menu in the dashboard with sections, descriptions and LKR prices, or link a PDF if your design is already finished."] },
+      { h: "A digital menu that you can edit in seconds", p: ["Prices of rice, chicken and seafood move often, and reprinting laminated menus is slow and costly. A dynamic QR menu keeps one printed code on every table while you edit dishes, mark items sold out and add specials from your phone. Guests always see today's menu.", "Build the menu in the dashboard with sections, descriptions and prices in your currency, or link a PDF if your design is already finished."] },
       { h: "Collect more Google reviews", p: ["Restaurants live and die by their Google rating. Print a review QR on the bill folder or table tent and invite every guest to rate their meal. A steady stream of recent reviews improves your position in local map results, which is where most diners choose a place."] },
       { h: "WhatsApp ordering and reservations", p: ["Add a WhatsApp QR with a pre-filled message such as \"Hi, I'd like to reserve a table for 4 at 7 pm\". Takeaway shops can put one on the window for after-hours orders. Staff reply on the phone they already use; no app or commission is needed."] },
       { h: "WiFi and social follow", p: ["A WiFi code on the table saves staff from repeating the password dozens of times a day. A small Instagram or Facebook code on the menu back grows your audience for free, giving you a way to announce new dishes and promotions."] },
@@ -19,14 +19,14 @@ export const useCases: Landing[] = [
     faqs: [
       { q: "How much does a QR menu cost?", a: "Nothing. Creating, editing and tracking dynamic QR menus is free." },
       { q: "Do guests need to install an app?", a: "No. Modern phone cameras open the menu in the browser directly." },
-      { q: "Can I show prices in LKR?", a: "Yes. LKR is the default currency, and you can change it." },
+      { q: "Can I show prices in my own currency?", a: "Yes. You can set any currency in the menu builder." },
       { q: "Can I have different menus per branch?", a: "Yes. Create one QR code per branch and edit each separately." },
     ],
     related: [R("/qr-code-generator/menu", "QR menu generator"), R("/guides/how-to-make-a-qr-menu-for-your-restaurant", "How to make a QR menu"), R("/qr-code-generator/google-review", "Google review QR")],
   },
   {
     slug: "hotels", name: "Hotels", mode: "wifi",
-    title: "QR Codes for Hotels & Guesthouses – WiFi, Menus, Check-in Info",
+    title: "Free QR Codes for Hotels & Guesthouses – WiFi, Menus, Check-in Info",
     h1: "QR Codes for Hotels, Villas and Guesthouses",
     description: "Free QR codes for hotels: instant WiFi access, room service menu, local guides, WhatsApp concierge and review requests.",
     intro: "Guests expect instant answers: the WiFi password, breakfast time, how to get a tuk-tuk, where to find the best sunset. QR codes put those answers in their hands without extra staff time or printed folders that go out of date. Here is how hotels, villas and guesthouses use them.",
@@ -48,7 +48,7 @@ export const useCases: Landing[] = [
   },
   {
     slug: "real-estate", name: "Real estate", mode: "url", placeholder: "https://example.com/listing/123",
-    title: "QR Codes for Real Estate – For Sale Boards, Brochures & Agents",
+    title: "Free QR Codes for Real Estate – For Sale Boards, Brochures & Agents",
     h1: "QR Codes for Real Estate Agents and Developers",
     description: "Free QR codes for property boards: photo galleries, video tours, brochures, location pins and WhatsApp enquiries. Track which boards perform.",
     intro: "A For Sale board is read by drivers and walkers in seconds. A QR code turns that short glance into a full listing with photos, floor plan and a way to contact the agent. Here is how real-estate professionals use QR codes effectively.",
@@ -57,7 +57,7 @@ export const useCases: Landing[] = [
       { h: "Video tours and photo galleries", p: ["Link to a YouTube walkthrough, a drone clip or a photo album. Viewers can explore the house standing on the pavement, which qualifies serious buyers before they ever call you."] },
       { h: "Instant agent contact", p: ["Use a vCard QR so interested buyers can save your details, or a WhatsApp QR with a message such as \"Interested in the Nugegoda 3-bedroom house\". That message tells you which property they mean, even when you have twenty listings."] },
       { h: "Brochures and project launches", p: ["Developers can print one QR on hoardings that opens a PDF brochure with floor plans, payment plans and map location. Update the PDF as units sell without touching the hoarding."] },
-      { h: "Measure board performance", list: ["Use one code per board and see scans by day.", "Compare locations to find which corners generate the most interest.", "Review the countries to understand overseas buyer interest, including Sri Lankans abroad."], p: ["These numbers support conversations with sellers about marketing effectiveness."] },
+      { h: "Measure board performance", list: ["Use one code per board and see scans by day.", "Compare locations to find which corners generate the most interest.", "Review the countries to understand overseas buyer interest."], p: ["These numbers support conversations with sellers about marketing effectiveness."] },
       { h: "Printing tips for boards", p: ["Roadside boards need large codes. A rule of thumb is one centimetre of code width for every ten centimetres of scanning distance. Use weatherproof vinyl, keep the code on a plain light background and avoid glossy finishes that reflect sunlight."] },
     ],
     faqs: [
@@ -69,8 +69,8 @@ export const useCases: Landing[] = [
     related: [R("/qr-code-generator/vcard", "vCard QR code"), R("/qr-code-generator/youtube", "YouTube QR code"), R("/qr-code-generator/location", "Location QR code")],
   },
   {
-    slug: "retail-shops", name: "Retail shops", mode: "url", placeholder: "https://your-shop.lk",
-    title: "QR Codes for Retail Shops – Products, Offers, Reviews & Loyalty",
+    slug: "retail-shops", name: "Retail shops", mode: "url", placeholder: "https://your-shop.com",
+    title: "Free QR Codes for Retail Shops – Products, Offers, Reviews & Loyalty",
     h1: "QR Codes for Retail Shops and Boutiques",
     description: "Free QR codes for shops: product info, WhatsApp orders, Google reviews, offers and social follow. Track which displays attract scans.",
     intro: "Small shops compete with online stores that offer endless information. QR codes let a physical shop answer the same questions: sizes, care instructions, stock, reviews, and delivery. They bridge counter and phone cheaply.",
@@ -92,7 +92,7 @@ export const useCases: Landing[] = [
   },
   {
     slug: "events", name: "Events", mode: "url", placeholder: "https://example.com/event",
-    title: "QR Codes for Events – Tickets, Schedules, Maps & Feedback",
+    title: "Free QR Codes for Events – Tickets, Schedules, Maps & Feedback",
     h1: "QR Codes for Events, Weddings and Conferences",
     description: "Free QR codes for events: tickets, schedules, venue maps, photo sharing and feedback forms. Update details without reprinting.",
     intro: "Event details change right up to the day: venue doors, speaker order, parking. QR codes let organisers print once and update later, and give attendees information on the device they already hold.",
@@ -114,10 +114,10 @@ export const useCases: Landing[] = [
   },
   {
     slug: "tuition-classes", name: "Tuition classes", mode: "whatsapp",
-    title: "QR Codes for Tuition Classes – Enrolment, Notes & Timetables",
+    title: "Free QR Codes for Tuition Classes – Enrolment, Notes & Timetables",
     h1: "QR Codes for Tuition Classes and Teachers",
     description: "Free QR codes for tutors and institutes: WhatsApp enrolment, class timetables, notes PDFs, YouTube lessons and payment details.",
-    intro: "Tutors and institutes in Sri Lanka rely on word of mouth, wall posters and WhatsApp groups. QR codes connect those channels: a poster on a lamp-post can enrol a student in one scan.",
+    intro: "Tutors and institutes rely on word of mouth, wall posters and WhatsApp groups. QR codes connect those channels: a poster on a lamp-post can enrol a student in one scan.",
     sections: [
       { h: "WhatsApp enrolment", p: ["Print a WhatsApp QR with a pre-filled message such as \"Hi, I'd like to join the Grade 11 Maths class\". Parents can message from the pavement without noting down a number."] },
       { h: "Timetables and class updates", p: ["Link a dynamic QR to your timetable page or PDF, and edit it when classes are rescheduled around exams or holidays. Students keep the same code on their desk or exercise book."] },
@@ -136,7 +136,7 @@ export const useCases: Landing[] = [
   },
   {
     slug: "tourism", name: "Tourism", mode: "url", placeholder: "https://example.com/tour",
-    title: "QR Codes for Tourism – Tours, Guides, Maps & Bookings",
+    title: "Free QR Codes for Tourism – Tours, Guides, Maps & Bookings",
     h1: "QR Codes for Tourism, Tour Guides and Attractions",
     description: "Free QR codes for tour operators, tuk-tuk drivers, homestays and attractions: bookings via WhatsApp, maps, multilingual guides and reviews.",
     intro: "Tourists arrive with phones, limited local SIM data and little knowledge of local services. QR codes meet them at the right moment: at the airport, on the beach, at a temple entrance, in a tuk-tuk.",
@@ -149,16 +149,16 @@ export const useCases: Landing[] = [
       { h: "Weather and durability", p: ["Humid, sunny conditions fade printing. Use UV-resistant vinyl or laminate and replace sun-faded codes. Test scanning at the outdoor time of day when tourists will use them."] },
     ],
     faqs: [
-      { q: "Do tourists need Sri Lankan data to scan?", a: "They need mobile data or WiFi to load the linked page; offer a WiFi code where possible." },
+      { q: "Do tourists need local mobile data to scan?", a: "They need mobile data or WiFi to load the linked page; offer a WiFi code where possible." },
       { q: "Can I show prices in USD?", a: "Yes, write them on your linked page or menu item." },
       { q: "Are QR codes useful for tuk-tuk drivers?", a: "Yes, as a WhatsApp booking link and review prompt." },
       { q: "Is it free?", a: "Yes." },
     ],
-    related: [R("/sri-lanka", "QR codes in Sri Lanka"), R("/qr-code-generator/location", "Location QR code"), R("/qr-code-generator/whatsapp", "WhatsApp QR code")],
+    related: [R("/qr-code-generator/location", "Location QR code"), R("/qr-code-generator/whatsapp", "WhatsApp QR code")],
   },
   {
-    slug: "salons", name: "Salons", mode: "url", placeholder: "https://your-salon.lk/book",
-    title: "QR Codes for Salons & Spas – Bookings, Price Lists & Reviews",
+    slug: "salons", name: "Salons", mode: "url", placeholder: "https://your-salon.com/book",
+    title: "Free QR Codes for Salons & Spas – Bookings, Price Lists & Reviews",
     h1: "QR Codes for Salons, Barbers and Spas",
     description: "Free QR codes for beauty businesses: WhatsApp booking, price list, Instagram portfolio and Google reviews. Edit prices anytime.",
     intro: "Beauty businesses sell on trust and visuals. QR codes help clients book, browse your work and review you, with almost no work for the front desk.",

@@ -8,8 +8,8 @@ import { BUSINESS, STAND_PATH } from "@/lib/business";
 import { SITE_URL } from "@/lib/env";
 
 export const metadata = pageMetadata({
-  title: `3D Printed QR Code Table Stand Sri Lanka – LKR ${BUSINESS.standPriceLkr} | ${BUSINESS.name}`,
-  description: `Custom 3D printed QR code table stands for menus, Google reviews, WhatsApp and payment links. Only LKR ${BUSINESS.standPriceLkr} per stand, courier islandwide in Sri Lanka. Bulk orders welcome.`,
+  title: `Custom 3D Printed QR Code Stand – Ships Worldwide | ${BUSINESS.name}`,
+  description: `Custom 3D printed QR code table stands for menus, Google reviews, WhatsApp and payment links. Only LKR ${BUSINESS.standPriceLkr} per stand, shipped worldwide from Sri Lanka. Bulk orders welcome.`,
   path: STAND_PATH,
   image: "/images/ceylon3d-qr-stand-restaurant.jpg",
 });

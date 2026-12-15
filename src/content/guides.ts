@@ -34,7 +34,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "how-to-make-a-qr-menu-for-your-restaurant",
-    title: "How to Make a QR Menu for Your Restaurant (Free Guide)",
+    title: "How to Make a Free QR Menu for Your Restaurant (Guide)",
     h1: "How to Make a QR Menu for Your Restaurant",
     description: "A step-by-step guide to creating a QR menu for your restaurant or cafe: content, design, printing, placement and updating prices.",
     date: "2026-02-03",
@@ -65,7 +65,7 @@ export const guides: Guide[] = [
   },
   {
     slug: "qr-code-size-and-print-guidelines",
-    title: "QR Code Size and Print Guidelines: Make Codes That Scan",
+    title: "QR Code Size and Print Guidelines (Free Guide)",
     h1: "QR Code Size and Print Guidelines",
     description: "How big should a QR code be? Learn the minimum size, contrast, quiet zone, colour and material rules that make QR codes scan every time.",
     date: "2026-03-10",
@@ -126,8 +126,8 @@ export const guides: Guide[] = [
   },
   {
     slug: "best-places-to-put-a-qr-code-for-your-business",
-    title: "Best Places to Put a QR Code for Your Business",
-    h1: "Best Places to Put a QR Code for Your Business",
+    title: "12 Best Places to Put a QR Code (Free Guide)",
+    h1: "12 Best Places to Put a QR Code (Free Guide)",
     description: "Where do QR codes get the most scans? 12 proven placements for shops, restaurants and service businesses, plus tips for each.",
     date: "2026-05-12",
     intro: "A QR code is only as good as its location. The same code can get hundreds of scans on a table tent and none on the bottom of a menu. These placements consistently work, along with advice for making each one count.",

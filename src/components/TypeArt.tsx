@@ -37,7 +37,7 @@ export function ScanResults() {
   return (
     <div className="-mx-4 flex snap-x gap-6 overflow-x-auto px-4 pb-4 md:justify-center" role="list" aria-label="What happens after a scan">
       <div role="listitem"><Phone label="Link → website">
-        <div className="mx-2 rounded-md bg-card px-2 py-1 text-center text-muted">mycafe.lk</div>
+        <div className="mx-2 rounded-md bg-card px-2 py-1 text-center text-muted">mycafe.com</div>
         <div className="mt-2 flex-1 bg-gradient-to-b from-card to-bg p-3"><div className="h-16 rounded-lg bg-brand" /><div className="mt-3 h-2.5 w-3/4 rounded bg-border" /><div className="mt-1.5 h-2.5 w-1/2 rounded bg-border" /><div className="mt-4 grid h-7 place-items-center rounded-md bg-accent font-bold text-white">Book a table</div></div>
       </Phone></div>
       <div role="listitem"><Phone label="WiFi → connected">

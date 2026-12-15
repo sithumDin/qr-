@@ -122,7 +122,7 @@ export function AnalyticsPreview() {
   const days = [14, 22, 18, 30, 26, 41, 38, 33, 52, 47, 61, 58, 72, 66];
   const max = Math.max(...days);
   const dev: [string, number][] = [["Mobile", 82], ["Desktop", 12], ["Tablet", 6]];
-  const geo: [string, number][] = [["Sri Lanka", 74], ["India", 9], ["United Kingdom", 6]];
+  const geo: [string, number][] = [["United States", 41], ["United Kingdom", 22], ["India", 14]];
   return (
     <section aria-labelledby="an" className="mx-auto mt-20 max-w-5xl px-4">
       <p className="eyebrow">Scan analytics</p>

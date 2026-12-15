@@ -21,7 +21,7 @@ export const urlData = z.object({ url: httpUrl });
 export const menuData = z.object({
   name: z.string().trim().min(1).max(120),
   description: opt(500),
-  currency: z.string().trim().min(1).max(8).default("LKR"),
+  currency: z.string().trim().min(1).max(8).default("USD"),
   pdfUrl: optUrl,
   sections: z
     .array(

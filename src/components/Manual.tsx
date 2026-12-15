@@ -26,12 +26,12 @@ function Phone({ children, className = "" }: { children: ReactNode; className?: 
 
 function Step1() {
   return (
-    <Browser url="qrlanka.com/qr-code-generator/url">
+    <Browser url="qr.thingsstring.com/qr-code-generator/url">
       <div className="relative grid gap-5 p-5 sm:grid-cols-[1fr_auto]">
         <div className="grid content-start gap-4">
           <div className="relative">
             <p className="mb-1 text-xs font-semibold">Website link</p>
-            <div className="flex h-10 items-center rounded-xl border-2 border-fg bg-bg px-3 text-sm">https://mycafe.lk/menu<span className="caret" /></div>
+            <div className="flex h-10 items-center rounded-xl border-2 border-fg bg-bg px-3 text-sm">https://mycafe.com/menu<span className="caret" /></div>
             <Hot n={1} className="-right-2 -top-2" />
           </div>
           <div className="relative">
@@ -95,7 +95,7 @@ function Step3() {
               <span className="scanline" />
             </div>
           </div>
-          <span className="absolute inset-x-3 bottom-3 rounded-lg bg-white/95 px-2 py-1.5 text-center text-[10px] font-bold text-black">Open “mycafe.lk”</span>
+          <span className="absolute inset-x-3 bottom-3 rounded-lg bg-white/95 px-2 py-1.5 text-center text-[10px] font-bold text-black">Open “mycafe.com”</span>
         </Phone>
         <Hot n={2} className="-right-2 top-6" />
       </div>
@@ -110,8 +110,8 @@ function Step4() {
       <div className="relative rounded-2xl border border-border bg-bg p-4">
         <div className="flex items-center justify-between"><p className="text-sm font-bold">Table menu</p><span className="badge badge-accent">● Active</span></div>
         <p className="mt-3 text-xs font-semibold text-muted">Destination</p>
-        <p className="text-xs text-muted line-through">https://mycafe.lk/menu-old</p>
-        <div className="mt-1 flex h-9 items-center rounded-xl border-2 border-fg px-3 text-xs">https://mycafe.lk/menu-2026</div>
+        <p className="text-xs text-muted line-through">https://mycafe.com/menu-old</p>
+        <div className="mt-1 flex h-9 items-center rounded-xl border-2 border-fg px-3 text-xs">https://mycafe.com/menu-2026</div>
         <div className="mt-3 flex items-center justify-between">
           <span className="flex items-center gap-2 text-xs"><span className="relative h-5 w-9 rounded-full bg-accent"><span className="absolute right-0.5 top-0.5 h-4 w-4 rounded-full bg-white" /></span>Active</span>
           <span className="rounded-lg bg-brand px-3 py-1.5 text-xs font-bold text-brand-fg">Save</span>
@@ -125,7 +125,7 @@ function Step4() {
           <div className="mt-2 flex h-14 items-end gap-1.5" aria-hidden>{bars.map((b, i) => <span key={i} className="flex-1 rounded-t bg-brand" style={{ height: `${b}%`, opacity: 0.4 + i * 0.1 }} />)}</div>
           <Hot n={2} className="-right-2 -top-2" />
         </div>
-        {[["New scan", "Colombo · iPhone", "0.3s"], ["New scan", "Kandy · Android", "0.5s"]].map(([a, b, d]) => (
+        {[["New scan", "London · iPhone", "0.3s"], ["New scan", "Toronto · Android", "0.5s"]].map(([a, b, d]) => (
           <div key={b} className="toast flex items-center gap-3 rounded-xl border border-border bg-bg px-3 py-2 shadow-sm" style={{ animationDelay: d }}>
             <span className="h-2 w-2 rounded-full bg-accent" /><div className="text-xs"><p className="font-bold">{a}</p><p className="text-muted">{b}</p></div><span className="ml-auto text-[10px] text-muted">just now</span>
           </div>

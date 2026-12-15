@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import { SITE_NAME, SITE_URL } from "./env";
 
-export function pageMetadata(o: { title: string; description: string; path: string; image?: string }): Metadata {
+export function pageMetadata(o: { title: string; description: string; path: string; image?: string; absoluteTitle?: boolean }): Metadata {
   const url = `${SITE_URL}${o.path}`;
   const images = o.image ? [{ url: `${SITE_URL}${o.image}`, width: 1080, height: 1350 }] : undefined;
   return {
-    title: o.title,
+    title: o.absoluteTitle ? { absolute: o.title } : o.title,
     description: o.description,
     alternates: { canonical: url },
-    openGraph: { title: o.title, description: o.description, url, siteName: SITE_NAME, type: "website", locale: "en_LK", images },
+    robots: { index: true, follow: true, "max-snippet": -1, "max-image-preview": "large" },
+    openGraph: { title: o.title, description: o.description, url, siteName: SITE_NAME, type: "website", locale: "en_US", images },
     twitter: { card: "summary_large_image", title: o.title, description: o.description, images: images?.map((i) => i.url) },
   };
 }
@@ -22,7 +23,12 @@ export const organizationLd = () => ({
   url: SITE_URL,
   logo: abs("/icon.svg"),
 });
-export const websiteLd = () => ({ "@context": "https://schema.org", "@type": "WebSite", name: SITE_NAME, url: SITE_URL, inLanguage: "en" });
+export const websiteLd = () => ({ "@context": "https://schema.org", "@type": "WebSite", name: SITE_NAME, alternateName: `${SITE_NAME} – Free QR Code Generator`, url: SITE_URL, inLanguage: "en" });
+/** Names the key pages so search engines can show them as sitelinks under the homepage result. */
+export const siteNavLd = (items: { name: string; path: string }[]) => ({
+  "@context": "https://schema.org",
+  "@graph": items.map((i) => ({ "@type": "SiteNavigationElement", name: i.name, url: abs(i.path) })),
+});
 export const softwareLd = () => ({
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",

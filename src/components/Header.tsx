@@ -7,7 +7,6 @@ const NAV: [string, string][] = [
   ["/qr-code-generator", "QR code types"],
   ["/use-cases", "Use cases"],
   ["/guides", "Guides"],
-  ["/sri-lanka", "Sri Lanka"],
   [STAND_PATH, "3D stands"],
 ];
 

@@ -12,7 +12,7 @@ type AnyData = Record<string, any>;
 
 const blank: Record<Type, AnyData> = {
   url: { url: "" },
-  menu: { name: "", description: "", currency: "LKR", pdfUrl: "", sections: [{ name: "Mains", items: [{ name: "", description: "", price: "" }] }] },
+  menu: { name: "", description: "", currency: "USD", pdfUrl: "", sections: [{ name: "Mains", items: [{ name: "", description: "", price: "" }] }] },
   vcard: { name: "", company: "", jobTitle: "", phone: "", whatsapp: "", email: "", website: "", address: "", note: "" },
   links: { name: "", bio: "", avatarUrl: "", links: [{ label: "", url: "" }] },
 };
