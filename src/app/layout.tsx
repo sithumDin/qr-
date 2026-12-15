@@ -36,13 +36,19 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={inter.variable}>
+      {GTM_ID && (
+        <head>
+          {/* Written into the server HTML so Google's tag checker can find it. Skipped on private pages (QR landing pages, dashboard, email verification). */}
+          <script dangerouslySetInnerHTML={{ __html: `if(!/^\\/(p\\/|dashboard|verify-email)/.test(location.pathname)){window.dataLayer=window.dataLayer||[];window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=${GTM_ID}';document.head.appendChild(s);}` }} />
+        </head>
+      )}
       <body className="min-h-screen antialiased">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:p-3">Skip to content</a>
         <JsonLd data={[organizationLd(), websiteLd(), NAV_LD]} />
         <Header />
         <div id="main">{children}</div>
         <Footer />
-        {(GTM_ID || GA_ID) && <Analytics id={GA_ID} gtm={GTM_ID} />}
+        {!GTM_ID && GA_ID && <Analytics id={GA_ID} />}
       </body>
     </html>
   );
