@@ -5,7 +5,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { Analytics } from "@/components/Analytics";
-import { GA_ID, SITE_NAME, SITE_URL } from "@/lib/env";
+import { GA_ID, GTM_ID, SITE_NAME, SITE_URL } from "@/lib/env";
 import { organizationLd, siteNavLd, websiteLd } from "@/lib/seo";
 
 const NAV_LD = siteNavLd([
@@ -42,7 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <div id="main">{children}</div>
         <Footer />
-        {GA_ID && <Analytics id={GA_ID} />}
+        {(GTM_ID || GA_ID) && <Analytics id={GA_ID} gtm={GTM_ID} />}
       </body>
     </html>
   );

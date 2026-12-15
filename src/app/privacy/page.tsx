@@ -1,7 +1,7 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { BUSINESS, WHATSAPP_URL } from "@/lib/business";
-import { GA_ID, SITE_NAME } from "@/lib/env";
+import { GA_ID, GTM_ID, SITE_NAME } from "@/lib/env";
 import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({ title: "Privacy Policy", description: `What ${SITE_NAME} collects, which cookies it uses and how to ask for your data to be deleted.`, path: "/privacy" });
@@ -30,10 +30,10 @@ export default function Page() {
       <ul className={list}>
         <li>A sign-in cookie keeps you logged in for 14 days.</li>
         <li>A short-lived cookie protects Google sign-in and expires after 10 minutes.</li>
-        {GA_ID && <li>Google Analytics cookies measure visits, as described below.</li>}
+        {(GA_ID || GTM_ID) && <li>Google Analytics cookies measure visits, as described below.</li>}
       </ul>
 
-      {GA_ID && (
+      {(GA_ID || GTM_ID) && (
         <>
           <h2 className={h2}>Google Analytics</h2>
           <p className="mt-3 text-muted">We use Google Analytics to see which pages people visit and how they find us. Google receives information such as the page address, your device and browser, and your approximate location. It is not loaded on the pages opened by scanning a QR code, in your dashboard or on the email verification page. You can block it with your browser settings or <a className="underline underline-offset-4" href="https://tools.google.com/dlpage/gaoptout">Google&apos;s opt-out add-on</a>. See <a className="underline underline-offset-4" href="https://policies.google.com/technologies/partner-sites">how Google uses this data</a>.</p>
@@ -41,7 +41,7 @@ export default function Page() {
       )}
 
       <h2 className={h2}>Who else handles your data</h2>
-      <p className="mt-3 text-muted">We don&apos;t sell your data. It is handled by the providers that host the site and deliver our email{GA_ID ? ", by Google Analytics" : ""} and by Google if you choose Google sign-in.</p>
+      <p className="mt-3 text-muted">We don&apos;t sell your data. It is handled by the providers that host the site and deliver our email{GA_ID || GTM_ID ? ", by Google Analytics" : ""} and by Google if you choose Google sign-in.</p>
 
       <h2 className={h2}>Your choices</h2>
       <p className="mt-3 text-muted">To see, correct or delete your data, <a className="underline underline-offset-4" href={WHATSAPP_URL.split("?")[0]}>message us on WhatsApp</a> or call {BUSINESS.phones.map((p) => p.label).join(" / ")}.</p>
